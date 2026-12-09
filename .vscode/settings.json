@@ -1,0 +1,39 @@
+{
+  // Esconde do aluno, no VS Code, tudo que é técnico. O Claude continua vendo tudo.
+  // Para mostrar de novo, peça ao Claude: "quero ver os arquivos escondidos".
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true,
+    ".claude": true,
+    ".vscode": true,
+    ".mcp.json": true,
+    ".gitignore": true,
+    "CLAUDE.md": true,
+    "apps": true,
+    "packages": true,
+    "supabase": true,
+    "node_modules": true,
+    "dist": true,
+    "coverage": true,
+    ".wrangler": true,
+    "package.json": true,
+    "pnpm-lock.yaml": true,
+    "pnpm-workspace.yaml": true,
+    "tsconfig*.json": true,
+    "biome.json": true,
+    "biome.jsonc": true,
+    "vitest.config.*": true,
+    "vitest.workspace.*": true,
+    "wrangler.json": true,
+    "wrangler.jsonc": true,
+    "wrangler.toml": true,
+    "worker-configuration.d.ts": true,
+    ".dev.vars.example": true,
+    ".env.example": true,
+    ".npmrc": true,
+    ".nvmrc": true,
+    ".node-version": true,
+    "documentos/reports/seguranca": true
+  }
+}
